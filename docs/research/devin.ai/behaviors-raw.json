@@ -1,0 +1,303 @@
+{
+  "headerInitial": {
+    "scrollY": 0,
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "backdropFilter": "none",
+    "position": "fixed",
+    "transform": "none",
+    "opacity": "1"
+  },
+  "scrollBehaviors": [
+    {
+      "scrollY": 0,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview"
+      ]
+    },
+    {
+      "scrollY": 450,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview"
+      ]
+    },
+    {
+      "scrollY": 900,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Build with Devin"
+      ]
+    },
+    {
+      "scrollY": 1350,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Build with Devin"
+      ]
+    },
+    {
+      "scrollY": 1800,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Use cases",
+        "PR review & visual QA",
+        "Code migration + refactors",
+        "Issue triage + bug fixing"
+      ]
+    },
+    {
+      "scrollY": 2250,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Use cases",
+        "PR review & visual QA",
+        "Code migration + refactors",
+        "Scheduled chores and application development",
+        "Issue triage + bug fixing"
+      ]
+    },
+    {
+      "scrollY": 2700,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Documentation",
+        "Scheduled chores and application development",
+        "And many others"
+      ]
+    },
+    {
+      "scrollY": 3150,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Documentation",
+        "And many others",
+        "Learn & worktogether"
+      ]
+    },
+    {
+      "scrollY": 3600,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Learn & worktogether",
+        "Learns your codebase & picks up tribal knowledge",
+        "Works where your team works"
+      ]
+    },
+    {
+      "scrollY": 4050,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Learns your codebase & picks up tribal knowledge",
+        "Works where your team works",
+        "Multi-week, multi-repo projects"
+      ]
+    },
+    {
+      "scrollY": 4500,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Multi-week, multi-repo projects"
+      ]
+    },
+    {
+      "scrollY": 4950,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Able to work\nwith hundreds of tools"
+      ]
+    },
+    {
+      "scrollY": 5400,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Able to work\nwith hundreds of tools"
+      ]
+    },
+    {
+      "scrollY": 5850,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview"
+      ]
+    },
+    {
+      "scrollY": 6300,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview"
+      ]
+    },
+    {
+      "scrollY": 6750,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview"
+      ]
+    },
+    {
+      "scrollY": 7200,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Build more withDevin"
+      ]
+    },
+    {
+      "scrollY": 7470,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Build more withDevin"
+      ]
+    },
+    {
+      "scrollY": 7470,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Build more withDevin"
+      ]
+    },
+    {
+      "scrollY": 7470,
+      "header": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transform": "none"
+      },
+      "visibleSections": [
+        "How Nubank refactors millions of lines of code to improve engineering efficiency",
+        "Overview",
+        "Build more withDevin"
+      ]
+    }
+  ]
+}

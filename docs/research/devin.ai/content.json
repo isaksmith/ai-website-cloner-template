@@ -1,0 +1,314 @@
+{
+  "heroBadge": "",
+  "heroTitle": "Devin, the AIsoftware engineer",
+  "heroSubtitle": "",
+  "ctaTitle": "Build with Devin",
+  "ctaSubtitle": "",
+  "ctaButton": "",
+  "useCasesTitle": "Use cases",
+  "useCasesSubtitle": "Use Devin to plan and execute complex engineering tasks, from code migrations to on-call incident resolution.",
+  "useCaseCards": [
+    {
+      "title": "PR review & visual QA",
+      "link": "Learn about Devin Review",
+      "href": "https://app.devin.ai/review",
+      "hasImage": true,
+      "imageSrc": "https://devin.ai/assets/images/home-hero/hero_usecase_2.webp"
+    },
+    {
+      "title": "Documentation",
+      "link": "Learn more about DeepWiki >",
+      "href": "https://deepwiki.com/",
+      "hasImage": false
+    },
+    {
+      "title": "Code migration + refactors",
+      "hasImage": false
+    },
+    {
+      "title": "Scheduled chores and application development",
+      "hasImage": true,
+      "imageSrc": "https://devin.ai/assets/images/home-hero/hero_usecase_1.webp"
+    },
+    {
+      "title": "Issue triage + bug fixing",
+      "hasImage": true,
+      "imageSrc": "https://devin.ai/assets/images/home-hero/hero_usecase_3.webp"
+    },
+    {
+      "title": "And many others",
+      "hasImage": false
+    }
+  ],
+  "bentoTitle": "Learn & worktogether",
+  "bentoSubtitle": "Devin is built for engineering teams with complex, multi-repo projects.",
+  "bentoItems": [
+    {
+      "title": "Learns your codebase & picks up tribal knowledge",
+      "imageSrc": "https://devin.ai/_astro/card01.jj8teAfb.png"
+    },
+    {
+      "title": "Works where your team works",
+      "imageSrc": "https://devin.ai/_astro/card03-line.DAtBnR3W.png"
+    },
+    {
+      "title": "Multi-week, multi-repo projects",
+      "imageSrc": "https://devin.ai/_astro/card03-line-03.B6ZD_32F.png"
+    }
+  ],
+  "integrationTitle": "Able to work\nwith hundreds of tools",
+  "integrationSlides": [
+    {
+      "title": "GitHub",
+      "description": "Devin ships PRs the way your team does — picking up reviewfeedback and CI results to get each PR approved and merged.",
+      "imageSrc": "https://devin.ai/assets/images/integration01.png"
+    },
+    {
+      "title": "Linear",
+      "description": "Assign Devin tickets directly in Linear, or add a Devin label.",
+      "imageSrc": "https://devin.ai/assets/images/integration03.png"
+    },
+    {
+      "title": "Slack and Teams",
+      "description": "Tag Devin in any conversation to surface relevant context, dig intoissues, or turn discussions directly into PRs.",
+      "imageSrc": "https://devin.ai/assets/images/integration02.png"
+    },
+    {
+      "title": "Linear",
+      "description": "Assign Devin tickets directly in Linear, or add a Devin label.",
+      "imageSrc": "https://devin.ai/assets/images/integration03.png"
+    }
+  ],
+  "footerTitle": "Build more withDevin",
+  "footerButton": "",
+  "footerEnterprise": "Need Devin for your enterprise? Get started with Devin Enterprise Devin Enterprise provides additional capabilities, security and control for your organization. Learn about Devin Enterprise         Contact us",
+  "navItems": [
+    {
+      "text": "Product       Devin Cloud     Devin Desktop     Devin CLI        Devin Review     Devin Windows VM"
+    },
+    {
+      "text": "Devin Cloud",
+      "href": "https://devin.ai/cloud"
+    },
+    {
+      "text": "Devin Desktop",
+      "href": "https://devin.ai/desktop"
+    },
+    {
+      "text": "Devin CLI",
+      "href": "https://devin.ai/cli"
+    },
+    {
+      "text": "Devin Review",
+      "href": "https://devin.ai/review"
+    },
+    {
+      "text": "Devin Windows VM",
+      "href": "https://devin.ai/windows"
+    },
+    {
+      "text": "Solutions      Government     Partners"
+    },
+    {
+      "text": "Government",
+      "href": "https://devin.ai/government"
+    },
+    {
+      "text": "Partners",
+      "href": "https://devin.ai/solutions/partners"
+    },
+    {
+      "text": "Customers"
+    },
+    {
+      "text": "Customers",
+      "href": "https://devin.ai/customers"
+    },
+    {
+      "text": "Resources      Docs     Community     Devin University     Blog     Cognition Blog     Careers     Security"
+    },
+    {
+      "text": "Docs",
+      "href": "https://docs.devin.ai/"
+    },
+    {
+      "text": "Community",
+      "href": "https://devin.ai/community"
+    },
+    {
+      "text": "Devin University",
+      "href": "https://devin.ai/resources/university"
+    },
+    {
+      "text": "Blog",
+      "href": "https://devin.ai/blog"
+    },
+    {
+      "text": "Cognition Blog",
+      "href": "https://cognition.ai/blog"
+    },
+    {
+      "text": "Careers",
+      "href": "https://cognition.ai/careers"
+    },
+    {
+      "text": "Security",
+      "href": "https://devin.ai/security"
+    },
+    {
+      "text": "Pricing"
+    },
+    {
+      "text": "Pricing",
+      "href": "https://devin.ai/pricing"
+    },
+    {
+      "text": "Contact sales",
+      "href": "https://www.cognition.ai/get-started#company"
+    },
+    {
+      "text": "Download",
+      "href": "https://devin.ai/download"
+    },
+    {
+      "text": "Try Devin",
+      "href": "https://app.devin.ai/signup"
+    }
+  ],
+  "logoGrid": [
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    },
+    {
+      "alt": "",
+      "hasSvg": true
+    }
+  ],
+  "footerLinks": [
+    {
+      "text": "Get started",
+      "href": "https://app.devin.ai/signup"
+    },
+    {
+      "text": "Learn about Devin Enterprise",
+      "href": "https://devin.ai/enterprise"
+    },
+    {
+      "text": "Contact us",
+      "href": "https://www.cognition.ai/get-started#company"
+    },
+    {
+      "text": "Privacy policy",
+      "href": "https://www.cognition.ai/pages/privacy-policy"
+    },
+    {
+      "text": "Terms of service",
+      "href": "https://www.cognition.ai/pages/terms-of-service"
+    },
+    {
+      "text": "Your privacy choices",
+      "href": "https://devin.ai/privacy-choices"
+    },
+    {
+      "text": "Linkedin",
+      "href": "https://www.linkedin.com/company/cognition-ai-labs/"
+    },
+    {
+      "text": "X (Twitter)",
+      "href": "https://x.com/cognition"
+    }
+  ]
+}

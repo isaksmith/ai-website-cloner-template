@@ -1,0 +1,166 @@
+{
+  "tag": "body",
+  "childCount": 13,
+  "textPreview": "Product       Devin Cloud     Devin Desktop     Devin CLI        Devin Review     Devin Windows VM  ",
+  "children": [
+    {
+      "tag": "canvas",
+      "id": "canvas",
+      "childCount": 0,
+      "textPreview": ""
+    },
+    {
+      "tag": "div",
+      "id": "ui",
+      "childCount": 5,
+      "textPreview": "Product       Devin Cloud     Devin Desktop     Devin CLI        Devin Review     Devin Windows VM  ",
+      "children": [
+        {
+          "tag": "header",
+          "id": "site-header",
+          "childCount": 2,
+          "children": [
+            {
+              "tag": "div",
+              "id": "site-header__container",
+              "childCount": 2
+            },
+            {
+              "tag": "div",
+              "id": "site-menu",
+              "childCount": 2
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "vimeo-overlay",
+          "childCount": 3,
+          "children": [
+            {
+              "tag": "button",
+              "id": "vimeo-overlay__close-button",
+              "childCount": 1
+            },
+            {
+              "tag": "div",
+              "id": "vimeo-overlay__bg",
+              "childCount": 0
+            },
+            {
+              "tag": "div",
+              "id": "vimeo-overlay__container",
+              "classes": "o-container",
+              "childCount": 1
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "customers-overlay",
+          "childCount": 4,
+          "children": [
+            {
+              "tag": "button",
+              "id": "customers-overlay__close-button",
+              "childCount": 1
+            },
+            {
+              "tag": "div",
+              "id": "customers-overlay__bg",
+              "childCount": 0
+            },
+            {
+              "tag": "canvas",
+              "id": "customers-overlay__slider",
+              "childCount": 0
+            },
+            {
+              "tag": "div",
+              "id": "customers-overlay__content",
+              "childCount": 1
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "viewport-wrapper",
+          "childCount": 2,
+          "children": [
+            {
+              "tag": "div",
+              "id": "pages-container",
+              "childCount": 1
+            },
+            {
+              "tag": "div",
+              "id": "site-footer",
+              "classes": "o-section",
+              "childCount": 1
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "preloader",
+          "childCount": 0
+        }
+      ]
+    },
+    {
+      "tag": "script",
+      "childCount": 0,
+      "textPreview": "if (!window.__devinPrivacyOptedOut) {\n\t\t(function () {\n\t\t\tif (typeof window === 'undefined') return;"
+    },
+    {
+      "tag": "script",
+      "childCount": 0,
+      "textPreview": "if (!window.__devinPrivacyOptedOut) {\n\t\t!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.ex"
+    },
+    {
+      "tag": "script",
+      "childCount": 0,
+      "textPreview": "if (!window.__devinPrivacyOptedOut) {\n\t\t!function(w,d){if(!w.rdt){var p=w.rdt=function(){p.sendEvent"
+    },
+    {
+      "tag": "script",
+      "childCount": 0,
+      "textPreview": "if (!window.__devinPrivacyOptedOut) {\n\t\t!function(f,b,e,v,n,t,s)\n\t\t{if(f.fbq)return;n=f.fbq=function"
+    },
+    {
+      "tag": "script",
+      "childCount": 0,
+      "textPreview": "if (!window.__devinPrivacyOptedOut) {\n\t\t_linkedin_partner_id = '7392636';\n\t\twindow._linkedin_data_pa"
+    },
+    {
+      "tag": "script",
+      "childCount": 0,
+      "textPreview": "if (!window.__devinPrivacyOptedOut) {\n\t\t(function (l) {\n\t\t\tif (!l) {\n\t\t\t\twindow.lintrk = function (a"
+    },
+    {
+      "tag": "script",
+      "childCount": 0,
+      "textPreview": "for(var buttons=document.querySelectorAll(\"button.flex.w-fit.items-center.gap-2.rounded-full.py-3.te"
+    },
+    {
+      "tag": "script",
+      "childCount": 0,
+      "textPreview": "!function(b,e,f,g,a,c,d){b.fbq||(a=b.fbq=function(){a.callMethod?a.callMethod.apply(a,arguments):a.q"
+    },
+    {
+      "tag": "noscript",
+      "childCount": 0,
+      "textPreview": "<img height=\"1\" width=\"1\" style=\"display:none\" src=\"https://www.facebook.com/tr?id=1228809948990597&"
+    },
+    {
+      "tag": "img",
+      "childCount": 0,
+      "textPreview": ""
+    },
+    {
+      "tag": "img",
+      "childCount": 0,
+      "textPreview": ""
+    }
+  ]
+}
